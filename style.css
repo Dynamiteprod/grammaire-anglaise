@@ -1,0 +1,126 @@
+/* style.css */
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+nav#menu {
+    background-color: #333;
+}
+
+nav#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav#menu ul li {
+    margin: 0 10px;
+}
+
+nav#menu ul li button {
+    background: none;
+    border: none;
+    color: white;
+    padding: 14px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav#menu ul li button:hover {
+    background-color: #575757;
+    border-radius: 4px;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.section {
+    display: block;
+}
+
+.hidden {
+    display: none;
+}
+
+.levels button, .theme-buttons button, #finish-button, #stats button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.levels button:hover, .theme-buttons button:hover, #finish-button:hover, #stats button:hover {
+    background-color: #45a049;
+}
+
+.question {
+    background-color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.options button {
+    display: block;
+    margin: 5px 0;
+    width: 100%;
+    text-align: left;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.options button:hover {
+    background-color: #e7f5e6;
+}
+
+.correct {
+    background-color: #c8e6c9 !important;
+}
+
+.incorrect {
+    background-color: #ffcdd2 !important;
+}
+
+.stats {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 600px) {
+    nav#menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .levels button, .theme-buttons button, #finish-button, #stats button {
+        width: 90%;
+    }
+}
